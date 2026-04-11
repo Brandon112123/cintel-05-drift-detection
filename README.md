@@ -158,8 +158,6 @@ I created my own version of the example drift detector by copying the example fi
   - `ERRORS_DRIFT_THRESHOLD = 4.5`
   - `LATENCY_DRIFT_THRESHOLD = 2050`
 
-- I chose this modification because it changed how sensitive the project was when detecting drift between the reference data and current data.
-
 - The project still ran successfully after the change.
 
 ## What I Observed
