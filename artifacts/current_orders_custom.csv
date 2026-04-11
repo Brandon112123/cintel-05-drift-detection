@@ -1,0 +1,2 @@
+reference_avg_orders_processed,reference_avg_failed_orders,reference_avg_fulfillment_time_minutes,current_avg_orders_processed,current_avg_failed_orders,current_avg_fulfillment_time_minutes,orders_mean_difference,failed_orders_mean_difference,fulfillment_time_mean_difference,orders_is_drifting_flag,failed_orders_is_drifting_flag,fulfillment_time_is_drifting_flag
+128.3,2.1,41.1,159.9,5.8,52.6,31.6,3.7,11.5,true,true,true

@@ -1,0 +1,13 @@
+field_name,field_value
+reference_avg_orders_processed,128.3
+reference_avg_failed_orders,2.1
+reference_avg_fulfillment_time_minutes,41.1
+current_avg_orders_processed,159.9
+current_avg_failed_orders,5.8
+current_avg_fulfillment_time_minutes,52.6
+orders_mean_difference,31.6
+failed_orders_mean_difference,3.7
+fulfillment_time_mean_difference,11.5
+orders_is_drifting_flag,True
+failed_orders_is_drifting_flag,True
+fulfillment_time_is_drifting_flag,True
