@@ -142,3 +142,43 @@ git push -u origin main
 
 - Use the **UP ARROW** and **DOWN ARROW** in the terminal to scroll through past commands.
 - Use `CTRL+f` to find (and replace) text within a file.
+## My Modification
+
+I created my own version of the example drift detector by copying the example files and renaming `_case` to `_brandon`.
+
+## Professional Modification
+
+- I created my own version of the example drift detection project by copying the example files and renaming `_case` to `_smith`.
+
+- My technical modification was changing the drift thresholds in `smith_drift_detector.py`.
+
+- I changed the threshold values to:
+  - `REQUESTS_DRIFT_THRESHOLD = 50`
+  - `ERRORS_DRIFT_THRESHOLD = 4.5`
+  - `LATENCY_DRIFT_THRESHOLD = 2050`
+
+- I chose this modification because it changed how sensitive the project was when detecting drift between the reference data and current data.
+
+- The project still ran successfully after the change.
+
+## What I Observed
+
+- The reference averages, current averages, and mean differences stayed the same because I did not change the dataset.
+
+- The main change I observed was that the drift flags changed from `True` to `False`.
+
+
+## Insight Gained
+
+- I gained the insight that the threshold values directly affect wether data is flagged as drifting.
+
+## Run Confirmation
+
+- I ran the project successfully after making my modification.
+
+- My project script used:
+  - `src/cintel/smith_drift_detector.py`
+
+- My output files were saved as:
+  - `artifacts/drift_summary_smith.csv`
+  - `artifacts/drift_summary_long_smith.csv`
