@@ -98,18 +98,6 @@ Pipeline executed successfully!
 ========================
 ```
 
-And a new file named `project.log` will appear in the project folder.
-
-## Command Reference
-
-The commands below are used in the workflow guide above.
-They are provided here for convenience.
-
-Follow the guide for the **full instructions**.
-
-<details>
-<summary>Show command reference</summary>
-
 ### In a machine terminal (open in your `Repos` folder)
 
 After you get a copy of this repo in your own GitHub account,
