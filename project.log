@@ -433,3 +433,72 @@
 2026-04-11 11:11:20 | INFO | P5 | Pipeline executed successfully!
 2026-04-11 11:11:20 | INFO | P5 | ========================
 2026-04-11 11:11:20 | INFO | P5 | END main()
+2026-04-11 12:20:30 | INFO | P5 | === RUN START ===
+2026-04-11 12:20:30 | INFO | P5 | project=CINTEL
+2026-04-11 12:20:30 | INFO | P5 | repo_dir=cintel-05-drift-detection
+2026-04-11 12:20:30 | INFO | P5 | python=3.14.3
+2026-04-11 12:20:30 | INFO | P5 | os=Darwin 25.4.0
+2026-04-11 12:20:30 | INFO | P5 | shell=zsh
+2026-04-11 12:20:30 | INFO | P5 | cwd=.
+2026-04-11 12:20:30 | INFO | P5 | github_actions=False
+2026-04-11 12:20:30 | INFO | P5 | ========================
+2026-04-11 12:20:30 | INFO | P5 | START main()
+2026-04-11 12:20:30 | INFO | P5 | ========================
+2026-04-11 12:20:30 | INFO | P5 | ROOT_DIR = .
+2026-04-11 12:20:30 | INFO | P5 | CURRENT_FILE = data/current_orders_processed.csv
+2026-04-11 12:20:30 | INFO | P5 | OUTPUT_FILE = artifacts/current_orders_custom.csv
+2026-04-11 12:20:30 | INFO | P5 | ARTIFACTS_DIR = artifacts
+2026-04-11 12:20:30 | INFO | P5 | Loaded 20 total records
+2026-04-11 12:20:30 | INFO | P5 | Created 10 reference records
+2026-04-11 12:20:30 | INFO | P5 | Created 10 current records
+2026-04-11 12:20:30 | INFO | P5 | Calculated summary differences and drift flags
+2026-04-11 12:20:30 | INFO | P5 | Wrote drift summary file: /Users/brandonsmith/Repos/cintel-05-drift-detection/artifacts/current_orders_custom.csv
+2026-04-11 12:20:30 | INFO | P5 | Drift summary dataframe:
+2026-04-11 12:20:30 | INFO | P5 | shape: (1, 12)
+┌─────┬─────┬─────┬─────┬───┬─────┬─────┬─────┬─────┐
+│ ref ┆ ref ┆ ref ┆ cur ┆ … ┆ ful ┆ ord ┆ fai ┆ ful │
+│ ere ┆ ere ┆ ere ┆ ren ┆   ┆ fil ┆ ers ┆ led ┆ fil │
+│ nce ┆ nce ┆ nce ┆ t_a ┆   ┆ lme ┆ _is ┆ _or ┆ lme │
+│ _av ┆ _av ┆ _av ┆ vg_ ┆   ┆ nt_ ┆ _dr ┆ der ┆ nt_ │
+│ g_o ┆ g_f ┆ g_f ┆ ord ┆   ┆ tim ┆ ift ┆ s_i ┆ tim │
+│ rde ┆ ail ┆ ulf ┆ ers ┆   ┆ e_m ┆ ing ┆ s_d ┆ e_i │
+│ rs_ ┆ ed_ ┆ ill ┆ _pr ┆   ┆ ean ┆ _fl ┆ rif ┆ s_d │
+│ pro ┆ ord ┆ men ┆ oce ┆   ┆ _di ┆ ag  ┆ tin ┆ rif │
+│ ces ┆ ers ┆ t_t ┆ sse ┆   ┆ ffe ┆ --- ┆ g_f ┆ tin │
+│ sed ┆ --- ┆ ime ┆ d   ┆   ┆ ren ┆ boo ┆ lag ┆ g_f │
+│ --- ┆ f64 ┆ …   ┆ --- ┆   ┆ …   ┆ l   ┆ --- ┆ …   │
+│ f64 ┆     ┆ --- ┆ f64 ┆   ┆ --- ┆     ┆ boo ┆ --- │
+│     ┆     ┆ f64 ┆     ┆   ┆ f64 ┆     ┆ l   ┆ boo │
+│     ┆     ┆     ┆     ┆   ┆     ┆     ┆     ┆ l   │
+╞═════╪═════╪═════╪═════╪═══╪═════╪═════╪═════╪═════╡
+│ 128 ┆ 2.1 ┆ 41. ┆ 159 ┆ … ┆ 11. ┆ tru ┆ tru ┆ tru │
+│ .3  ┆     ┆ 1   ┆ .9  ┆   ┆ 5   ┆ e   ┆ e   ┆ e   │
+└─────┴─────┴─────┴─────┴───┴─────┴─────┴─────┴─────┘
+2026-04-11 12:20:30 | INFO | P5 | Let's make that a bit nicer to read...
+2026-04-11 12:20:30 | INFO | P5 | All remaining steps are about creating a nicer display.
+2026-04-11 12:20:30 | INFO | P5 | ========================
+2026-04-11 12:20:30 | INFO | P5 | Drift Detection Process: 
+2026-04-11 12:20:30 | INFO | P5 | ========================
+2026-04-11 12:20:30 | INFO | P5 | 1. Summarize each period with means.
+2026-04-11 12:20:30 | INFO | P5 | 2. Compute difference of means.
+2026-04-11 12:20:30 | INFO | P5 | 3. Flag drift if absolute difference of means exceeds a threshold.
+2026-04-11 12:20:30 | INFO | P5 | ========================
+2026-04-11 12:20:30 | INFO | P5 | Drift summary (one field per line):
+2026-04-11 12:20:30 | INFO | P5 | reference_avg_orders_processed: 128.3
+2026-04-11 12:20:30 | INFO | P5 | reference_avg_failed_orders: 2.1
+2026-04-11 12:20:30 | INFO | P5 | reference_avg_fulfillment_time_minutes: 41.1
+2026-04-11 12:20:30 | INFO | P5 | current_avg_orders_processed: 159.9
+2026-04-11 12:20:30 | INFO | P5 | current_avg_failed_orders: 5.8
+2026-04-11 12:20:30 | INFO | P5 | current_avg_fulfillment_time_minutes: 52.6
+2026-04-11 12:20:30 | INFO | P5 | orders_mean_difference: 31.6
+2026-04-11 12:20:30 | INFO | P5 | failed_orders_mean_difference: 3.7
+2026-04-11 12:20:30 | INFO | P5 | fulfillment_time_mean_difference: 11.5
+2026-04-11 12:20:30 | INFO | P5 | orders_is_drifting_flag: True
+2026-04-11 12:20:30 | INFO | P5 | failed_orders_is_drifting_flag: True
+2026-04-11 12:20:30 | INFO | P5 | fulfillment_time_is_drifting_flag: True
+2026-04-11 12:20:30 | INFO | P5 | Wrote long summary file: /Users/brandonsmith/Repos/cintel-05-drift-detection/artifacts/current_orders_custom_long.csv
+2026-04-11 12:20:30 | INFO | P5 | Wrote chart file: /Users/brandonsmith/Repos/cintel-05-drift-detection/artifacts/current_orders_custom_chart.png
+2026-04-11 12:20:30 | INFO | P5 | ========================
+2026-04-11 12:20:30 | INFO | P5 | Pipeline executed successfully!
+2026-04-11 12:20:30 | INFO | P5 | ========================
+2026-04-11 12:20:30 | INFO | P5 | END main()
