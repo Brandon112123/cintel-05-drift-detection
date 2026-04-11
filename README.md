@@ -126,6 +126,7 @@ git add -A
 uvx pre-commit run --all-files
 
 uv run python -m cintel.case_drift_detector
+uv run python -m cintel.smith_drift_detector
 
 uv run ruff format .
 uv run ruff check . --fix
