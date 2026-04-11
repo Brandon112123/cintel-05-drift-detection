@@ -47,9 +47,19 @@ The example pipeline reads system metrics from:
 `data/reference_metrics_case.csv`
 `data/current_metrics_case.csv`
 
-Each row represents one observation of system behavior.
-The pipeline compares the reference and current datasets,
-summarizes average values, and saves the drift results as an artifact.
+My custom project reads data from:
+
+`data/current_orders_processed.csv`
+
+This custom file includes:
+
+- `orders_processed`
+- `failed_orders`
+- `fulfillment_time_minutes`
+
+Each row represents one observation of the data.
+The custom project splits the file into an earlier reference period
+and a later current period.
 
 ## Working Files
 
@@ -58,8 +68,8 @@ You'll work with just these areas:
 - **data/** - it starts with the data
 - **docs/** - tell the story
 - **src/cintel/** - where the magic happens
-- **pyproject.toml** - update authorship & links
-- **zensical.toml** - update authorship & links
+- **pyproject.toml** - update authorship and links
+- **zensical.toml** - update authorship and links
 
 ## Instructions
 
@@ -80,8 +90,7 @@ Working through issues is part of implementing professional projects.
 
 ## Success
 
-After completing Phase 1. **Start & Run**, you'll have your own GitHub project,
-running on your machine, and running the example will print out:
+After completing the project, the custom pipeline prints out:
 
 ```shell
 ========================
@@ -125,6 +134,8 @@ uvx pre-commit install
 git add -A
 uvx pre-commit run --all-files
 
+uv add matplotlib
+
 uv run python -m cintel.case_drift_detector
 uv run python -m cintel.smith_drift_detector
 uv run python -m cintel.custom_drift_detector
@@ -138,47 +149,21 @@ git commit -m "update"
 git push -u origin main
 ```
 
-</details>
+## Custom Project
 
-## Notes
+### Dataset
+I used a custom CSV file called `current_orders_processed.csv`. It included three columns: `orders_processed`, `failed_orders`, and `fulfillment_time_minutes`. The data was then split into an earlier reference period and a later current period.
 
-- Use the **UP ARROW** and **DOWN ARROW** in the terminal to scroll through past commands.
-- Use `CTRL+f` to find (and replace) text within a file.
-## My Modification
+### Signals
+The main signals I used were average orders processed, average failed orders, and average fulfillment time. These signals helped show if the current data was drifting away from the earlier baseline.
 
-I created my own version of the example drift detector by copying the example files and renaming `_case` to `_brandon`.
+### Experiments
+For my modification, I changed the original example so it worked with my custom dataset instead of the starter system metrics data. I also used one CSV file and split it into two periods. I added a chart artifact too so the comparison was easier to see.
 
-## Professional Modification
+### Results
+The project calculated average values for the reference and current periods, measured the differences, and flagged drift when the changes passed the thresholds. It also created CSV artifact files and a chart.
 
-- I created my own version of the example drift detection project by copying the example files and renaming `_case` to `_smith`.
+### Interpretation
+This means the project can help show when important changes are happening in the data over time. It gives useful information by showing if the current period looks different from the earlier baseline. This could help someone notice trends sooner.
 
-- My technical modification was changing the drift thresholds in `smith_drift_detector.py`.
-
-- I changed the threshold values to:
-  - `REQUESTS_DRIFT_THRESHOLD = 50`
-  - `ERRORS_DRIFT_THRESHOLD = 4.5`
-  - `LATENCY_DRIFT_THRESHOLD = 2050`
-
-- The project still ran successfully after the change.
-
-## What I Observed
-
-- The reference averages, current averages, and mean differences stayed the same because I did not change the dataset.
-
-- The main change I observed was that the drift flags changed from `True` to `False`.
-
-
-## Insight Gained
-
-- I gained the insight that the threshold values directly affect wether data is flagged as drifting.
-
-## Run Confirmation
-
-- I ran the project successfully after making my modification.
-
-- My project script used:
-  - `src/cintel/smith_drift_detector.py`
-
-- My output files were saved as:
-  - `artifacts/drift_summary_smith.csv`
-  - `artifacts/drift_summary_long_smith.csv`
+![Custom Drift Chart](docs/images/current_orders_custom_chart.png)
